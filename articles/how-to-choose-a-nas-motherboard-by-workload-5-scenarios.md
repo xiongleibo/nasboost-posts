@@ -2,7 +2,7 @@
 title: "ワークロード別に選ぶ NAS マザーボード（5 つのシナリオ）"
 emoji: "📝"
 type: "tech"
-topics: []
+topics: ["nas"]
 published: true
 ---
 
