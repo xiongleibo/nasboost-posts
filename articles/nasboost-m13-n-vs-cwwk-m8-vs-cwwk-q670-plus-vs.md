@@ -1,8 +1,8 @@
 ---
-title: "NASBOOST M13-N vs CWWK M8 vs CWWK Q670 Plus vs NASBOOST C246-N：DIY NASに最適なマザーボードは？"
+title: "NASBOOST M13-N vs CWWK M8 vs CWWK Q670 Plus vs NASBOOST C246-N：DIY NAS"
 emoji: "📝"
 type: "tech"
-topics: ["NAS", "NAS マザーボード", "ハードウェア選定", "ホームラボ", "自作 NAS"]
+topics: ["nas"]
 published: true
 ---
 
